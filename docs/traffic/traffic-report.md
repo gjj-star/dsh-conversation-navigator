@@ -1,19 +1,19 @@
 # dsh-conversation-navigator 流量报告
 
-> 自动生成于 2026-11-30 13:52Z · 数据源 npm downloads + GitHub traffic
+> 自动生成于 2026-12-01 21:19Z · 数据源 npm downloads + GitHub traffic
 > 图表：[traffic-trend.svg](./traffic-trend.svg) · 原始归档：[traffic-archive.json](./traffic-archive.json)
 
-## 汇总（2026-08-17 → 2026-11-30）
+## 汇总（2026-08-17 → 2026-12-01）
 
 | 指标 | 累计 | 最近 7 天日均 | 峰值日 |
 | --- | --- | --- | --- |
-| npm 下载 | 12,306 | 50 | 2026-08-17 |
-| GitHub 独立访客 | 765 | 1 | 2026-08-28 |
-| GitHub 独立克隆者 | 1,188 | 10 | 2026-08-17 |
+| npm 下载 | 12,351 | 47 | 2026-08-17 |
+| GitHub 独立访客 | 771 | 2 | 2026-08-28 |
+| GitHub 独立克隆者 | 1,220 | 13 | 2026-08-17 |
 | Stars | 22 | — | — |
 | Forks | 1 | — | — |
 
-最近发版：**0.2.11** @ 2026-09-30（62 天前）
+最近发版：**0.2.11** @ 2026-09-30（63 天前）
 
 ## 逐日明细
 
@@ -123,14 +123,15 @@
 | 2026-11-26 | 62 | 2/2 | 46/25 |  |
 | 2026-11-27 | 62 | 1/1 | 19/10 |  |
 | 2026-11-28 | 44 | 4/2 | 23/16 |  |
-| 2026-11-29 | 57 | — | — |  |
-| 2026-11-30 | 0 | — | — |  |
+| 2026-11-29 | 57 | 3/3 | 18/13 |  |
+| 2026-11-30 | 45 | 4/3 | 25/19 |  |
+| 2026-12-01 | 0 | — | — |  |
 
 ## 流量来源（近 14 天）
 
 | 来源 | 次数 | 独立 |
 | --- | --- | --- |
-| github.com | 3 | 3 |
+| github.com | 2 | 2 |
 | Bing | 1 | 1 |
 
 
@@ -138,15 +139,15 @@
 
 | 路径 | 次数 | 独立 |
 | --- | --- | --- |
-| /gjj-star/dsh-conversation-navigator | 30 | 27 |
-| /gjj-star/dsh-conversation-navigator/tree/main | 2 | 2 |
+| /gjj-star/dsh-conversation-navigator | 31 | 27 |
+| /gjj-star/dsh-conversation-navigator/graphs/traffic | 2 | 1 |
 | /gjj-star/dsh-conversation-navigator/blob/689b1e51b8356f568ca1a1e31404de9ded91bd97/README.md | 1 | 1 |
 | /gjj-star/dsh-conversation-navigator/blob/main/README.en.md | 1 | 1 |
 | /gjj-star/dsh-conversation-navigator/blob/main/README.md | 1 | 1 |
-| /gjj-star/dsh-conversation-navigator/graphs/traffic | 1 | 1 |
 | /gjj-star/dsh-conversation-navigator/issues | 1 | 1 |
 | /gjj-star/dsh-conversation-navigator/pulse | 1 | 1 |
 | /gjj-star/dsh-conversation-navigator/releases | 1 | 1 |
+| /gjj-star/dsh-conversation-navigator/tree/main | 1 | 1 |
 
 ## 口径说明
 
