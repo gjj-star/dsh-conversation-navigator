@@ -110,7 +110,9 @@
   "2026-11-28": 44,
   "2026-11-29": 57,
   "2026-11-30": 45,
-  "2026-12-01": 0
+  "2026-12-01": 44,
+  "2026-12-02": 0,
+  "2026-12-03": 0
  },
  "viewsDaily": {
   "2026-08-17": {
@@ -641,6 +643,11 @@
   "2026-11-30": {
    "count": 4,
    "uniques": 3,
+   "source": "github-api"
+  },
+  "2026-12-01": {
+   "count": 2,
+   "uniques": 2,
    "source": "github-api"
   }
  },
@@ -1174,6 +1181,11 @@
    "count": 25,
    "uniques": 19,
    "source": "github-api"
+  },
+  "2026-12-01": {
+   "count": 18,
+   "uniques": 15,
+   "source": "github-api"
   }
  },
  "starsDaily": {
@@ -1364,8 +1376,8 @@
   {
    "path": "/gjj-star/dsh-conversation-navigator",
    "title": "Overview",
-   "count": 31,
-   "uniques": 27
+   "count": 30,
+   "uniques": 26
   },
   {
    "path": "/gjj-star/dsh-conversation-navigator/graphs/traffic",
@@ -1421,16 +1433,10 @@
   "forks": 1,
   "watchers": 0,
   "openIssues": 0,
-  "pushedAt": "2026-11-30T13:52:13Z",
-  "size": 19383
+  "pushedAt": "2026-12-01T21:19:50Z",
+  "size": 19404
  },
  "history": [
-  {
-   "at": "2026-11-02T11:19:04.187Z",
-   "npm": "days=78",
-   "github": "views=14 clones=14",
-   "stars": "total=22"
-  },
   {
    "at": "2026-11-03T10:57:43.929Z",
    "npm": "days=79",
@@ -1604,11 +1610,17 @@
    "npm": "days=107",
    "github": "views=14 clones=14",
    "stars": "total=22"
+  },
+  {
+   "at": "2026-12-03T02:30:32.253Z",
+   "npm": "days=109",
+   "github": "views=14 clones=14",
+   "stars": "total=22"
   }
  ],
  "recovered": "recovered from DSH session logs (queries at 2026-08-25 and 2026-09-07); GitHub traffic API keeps only a rolling 14-day window",
  "latestVersion": "0.2.11",
- "updatedAt": "2026-12-01T21:19:49.465Z",
+ "updatedAt": "2026-12-03T02:30:32.253Z",
  "weeklyChecks": [
   {
    "at": "2026-09-30T03:04:31.393Z",
@@ -2317,12 +2329,23 @@
    "diff": 0,
    "gapDays": 0,
    "windowMatched": true
+  },
+  {
+   "at": "2026-12-03T02:30:32.253Z",
+   "total": 372,
+   "window": [
+    "2026-11-25",
+    "2026-12-01"
+   ],
+   "dailySum": 372,
+   "diff": 0,
+   "gapDays": 0,
+   "windowMatched": true
   }
  ],
  "latestVersions": {
   "0.1.0": 8,
   "0.2.10": 1,
-  "0.2.11": 386,
-  "0.2.5": 1
+  "0.2.11": 363
  }
 }
