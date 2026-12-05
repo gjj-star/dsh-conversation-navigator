@@ -1,19 +1,19 @@
 # dsh-conversation-navigator 流量报告
 
-> 自动生成于 2026-12-04 04:26Z · 数据源 npm downloads + GitHub traffic
+> 自动生成于 2026-12-05 12:07Z · 数据源 npm downloads + GitHub traffic
 > 图表：[traffic-trend.svg](./traffic-trend.svg) · 原始归档：[traffic-archive.json](./traffic-archive.json)
 
-## 汇总（2026-08-17 → 2026-12-04）
+## 汇总（2026-08-17 → 2026-12-05）
 
 | 指标 | 累计 | 最近 7 天日均 | 峰值日 |
 | --- | --- | --- | --- |
-| npm 下载 | 12,432 | 32 | 2026-08-17 |
-| GitHub 独立访客 | 774 | 2 | 2026-08-28 |
-| GitHub 独立克隆者 | 1,260 | 13 | 2026-08-17 |
+| npm 下载 | 12,645 | 57 | 2026-08-17 |
+| GitHub 独立访客 | 777 | 2 | 2026-08-28 |
+| GitHub 独立克隆者 | 1,299 | 16 | 2026-08-17 |
 | Stars | 22 | — | — |
 | Forks | 1 | — | — |
 
-最近发版：**0.2.11** @ 2026-09-30（65 天前）
+最近发版：**0.2.11** @ 2026-09-30（66 天前）
 
 ## 逐日明细
 
@@ -127,14 +127,15 @@
 | 2026-11-30 | 45 | 4/3 | 25/19 |  |
 | 2026-12-01 | 44 | 2/2 | 18/15 |  |
 | 2026-12-02 | 37 | 1/1 | 37/25 |  |
-| 2026-12-03 | 0 | — | — |  |
-| 2026-12-04 | 0 | — | — |  |
+| 2026-12-03 | 166 | 2/2 | 27/19 |  |
+| 2026-12-04 | 47 | 4/1 | 25/20 |  |
+| 2026-12-05 | 0 | — | — |  |
 
 ## 流量来源（近 14 天）
 
 | 来源 | 次数 | 独立 |
 | --- | --- | --- |
-| github.com | 2 | 2 |
+| github.com | 5 | 4 |
 | Bing | 1 | 1 |
 
 
@@ -142,14 +143,14 @@
 
 | 路径 | 次数 | 独立 |
 | --- | --- | --- |
-| /gjj-star/dsh-conversation-navigator | 30 | 26 |
-| /gjj-star/dsh-conversation-navigator/graphs/traffic | 2 | 1 |
+| /gjj-star/dsh-conversation-navigator | 27 | 24 |
 | /gjj-star/dsh-conversation-navigator/blob/689b1e51b8356f568ca1a1e31404de9ded91bd97/README.md | 1 | 1 |
 | /gjj-star/dsh-conversation-navigator/blob/main/README.en.md | 1 | 1 |
-| /gjj-star/dsh-conversation-navigator/issues | 1 | 1 |
-| /gjj-star/dsh-conversation-navigator/pulse | 1 | 1 |
+| /gjj-star/dsh-conversation-navigator/blob/main/assets/screenshots/01-main-dark.png | 1 | 1 |
+| /gjj-star/dsh-conversation-navigator/graphs/traffic | 1 | 1 |
 | /gjj-star/dsh-conversation-navigator/releases | 1 | 1 |
 | /gjj-star/dsh-conversation-navigator/tree/main | 1 | 1 |
+| /gjj-star/dsh-conversation-navigator/tree/main/assets/screenshots | 1 | 1 |
 
 ## 口径说明
 
