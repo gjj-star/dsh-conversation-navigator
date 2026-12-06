@@ -114,7 +114,8 @@
   "2026-12-02": 37,
   "2026-12-03": 166,
   "2026-12-04": 47,
-  "2026-12-05": 0
+  "2026-12-05": 45,
+  "2026-12-06": 0
  },
  "viewsDaily": {
   "2026-08-17": {
@@ -664,6 +665,11 @@
   },
   "2026-12-04": {
    "count": 4,
+   "uniques": 1,
+   "source": "github-api"
+  },
+  "2026-12-05": {
+   "count": 1,
    "uniques": 1,
    "source": "github-api"
   }
@@ -1218,6 +1224,11 @@
    "count": 25,
    "uniques": 20,
    "source": "github-api"
+  },
+  "2026-12-05": {
+   "count": 17,
+   "uniques": 11,
+   "source": "github-api"
   }
  },
  "starsDaily": {
@@ -1412,12 +1423,6 @@
    "uniques": 24
   },
   {
-   "path": "/gjj-star/dsh-conversation-navigator/blob/689b1e51b8356f568ca1a1e31404de9ded91bd97/README.md",
-   "title": "/blob/689b1e51b8356f568ca1a1e31404de9ded91bd97/README.md",
-   "count": 1,
-   "uniques": 1
-  },
-  {
    "path": "/gjj-star/dsh-conversation-navigator/blob/main/README.en.md",
    "title": "/blob/main/README.en.md",
    "count": 1,
@@ -1459,16 +1464,10 @@
   "forks": 1,
   "watchers": 0,
   "openIssues": 0,
-  "pushedAt": "2026-12-04T04:26:55Z",
-  "size": 18425
+  "pushedAt": "2026-12-05T12:07:08Z",
+  "size": 18431
  },
  "history": [
-  {
-   "at": "2026-11-05T11:02:54.738Z",
-   "npm": "days=81",
-   "github": "views=14 clones=14",
-   "stars": "total=22"
-  },
   {
    "at": "2026-11-06T11:00:11.304Z",
    "npm": "days=82",
@@ -1642,24 +1641,18 @@
    "npm": "days=111",
    "github": "views=14 clones=14",
    "stars": "total=22"
+  },
+  {
+   "at": "2026-12-06T12:03:30.209Z",
+   "npm": "days=112",
+   "github": "views=14 clones=14",
+   "stars": "total=22"
   }
  ],
  "recovered": "recovered from DSH session logs (queries at 2026-08-25 and 2026-09-07); GitHub traffic API keeps only a rolling 14-day window",
  "latestVersion": "0.2.11",
- "updatedAt": "2026-12-05T12:07:07.711Z",
+ "updatedAt": "2026-12-06T12:03:30.209Z",
  "weeklyChecks": [
-  {
-   "at": "2026-10-01T10:13:55.359Z",
-   "total": 542,
-   "window": [
-    "2026-09-23",
-    "2026-09-29"
-   ],
-   "dailySum": 542,
-   "diff": 0,
-   "gapDays": 0,
-   "windowMatched": true
-  },
   {
    "at": "2026-10-02T09:51:35.204Z",
    "total": 749,
@@ -2379,11 +2372,23 @@
    "diff": 0,
    "gapDays": 0,
    "windowMatched": true
+  },
+  {
+   "at": "2026-12-06T12:03:30.209Z",
+   "total": 441,
+   "window": [
+    "2026-11-29",
+    "2026-12-05"
+   ],
+   "dailySum": 441,
+   "diff": 0,
+   "gapDays": 0,
+   "windowMatched": true
   }
  ],
  "latestVersions": {
   "0.1.0": 9,
-  "0.1.1": 3,
+  "0.1.1": 4,
   "0.1.10": 3,
   "0.1.11": 3,
   "0.1.12": 3,
@@ -2411,14 +2416,14 @@
   "0.2.0": 3,
   "0.2.1": 3,
   "0.2.10": 4,
-  "0.2.11": 322,
-  "0.2.2": 3,
+  "0.2.11": 320,
+  "0.2.2": 4,
   "0.2.3": 3,
   "0.2.4": 3,
   "0.2.5": 3,
   "0.2.6": 3,
   "0.2.7": 3,
   "0.2.8": 3,
-  "0.2.9": 3
+  "0.2.9": 4
  }
 }
