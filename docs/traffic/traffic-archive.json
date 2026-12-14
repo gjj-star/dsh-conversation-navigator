@@ -122,7 +122,8 @@
   "2026-12-10": 44,
   "2026-12-11": 146,
   "2026-12-12": 144,
-  "2026-12-13": 0
+  "2026-12-13": 113,
+  "2026-12-14": 0
  },
  "viewsDaily": {
   "2026-08-17": {
@@ -708,6 +709,16 @@
   "2026-12-11": {
    "count": 3,
    "uniques": 3,
+   "source": "github-api"
+  },
+  "2026-12-12": {
+   "count": 2,
+   "uniques": 2,
+   "source": "github-api"
+  },
+  "2026-12-13": {
+   "count": 2,
+   "uniques": 2,
    "source": "github-api"
   }
  },
@@ -1296,6 +1307,16 @@
    "count": 26,
    "uniques": 14,
    "source": "github-api"
+  },
+  "2026-12-12": {
+   "count": 28,
+   "uniques": 17,
+   "source": "github-api"
+  },
+  "2026-12-13": {
+   "count": 31,
+   "uniques": 20,
+   "source": "github-api"
   }
  },
  "starsDaily": {
@@ -1477,12 +1498,12 @@
    "uniques": 4
   },
   {
-   "referrer": "Bing",
+   "referrer": "Google",
    "count": 1,
    "uniques": 1
   },
   {
-   "referrer": "Google",
+   "referrer": "relatedrepos.com",
    "count": 1,
    "uniques": 1
   }
@@ -1491,8 +1512,8 @@
   {
    "path": "/gjj-star/dsh-conversation-navigator",
    "title": "Overview",
-   "count": 25,
-   "uniques": 22
+   "count": 23,
+   "uniques": 20
   },
   {
    "path": "/gjj-star/dsh-conversation-navigator/blob/main/assets/screenshots/01-main-dark.png",
@@ -1501,20 +1522,14 @@
    "uniques": 1
   },
   {
+   "path": "/gjj-star/dsh-conversation-navigator/blob/main/package.json",
+   "title": "/blob/main/package.json",
+   "count": 1,
+   "uniques": 1
+  },
+  {
    "path": "/gjj-star/dsh-conversation-navigator/graphs/traffic",
    "title": "/graphs/traffic",
-   "count": 1,
-   "uniques": 1
-  },
-  {
-   "path": "/gjj-star/dsh-conversation-navigator/releases",
-   "title": "/releases",
-   "count": 1,
-   "uniques": 1
-  },
-  {
-   "path": "/gjj-star/dsh-conversation-navigator/tree/main",
-   "title": "/tree/main",
    "count": 1,
    "uniques": 1
   },
@@ -1530,16 +1545,10 @@
   "forks": 2,
   "watchers": 0,
   "openIssues": 1,
-  "pushedAt": "2026-12-12T18:24:42Z",
-  "size": 18578
+  "pushedAt": "2026-12-13T17:54:33Z",
+  "size": 18599
  },
  "history": [
-  {
-   "at": "2026-11-13T11:07:50.223Z",
-   "npm": "days=89",
-   "github": "views=14 clones=14",
-   "stars": "total=22"
-  },
   {
    "at": "2026-11-14T10:34:49.229Z",
    "npm": "days=90",
@@ -1713,24 +1722,18 @@
    "npm": "days=119",
    "github": "views=14 clones=14",
    "stars": "total=22"
+  },
+  {
+   "at": "2026-12-14T19:29:01.278Z",
+   "npm": "days=120",
+   "github": "views=14 clones=14",
+   "stars": "total=22"
   }
  ],
  "recovered": "recovered from DSH session logs (queries at 2026-08-25 and 2026-09-07); GitHub traffic API keeps only a rolling 14-day window",
  "latestVersion": "0.2.11",
- "updatedAt": "2026-12-13T17:54:32.620Z",
+ "updatedAt": "2026-12-14T19:29:01.278Z",
  "weeklyChecks": [
-  {
-   "at": "2026-10-10T09:55:59.880Z",
-   "total": 463,
-   "window": [
-    "2026-10-02",
-    "2026-10-08"
-   ],
-   "dailySum": 463,
-   "diff": 0,
-   "gapDays": 1,
-   "windowMatched": true
-  },
   {
    "at": "2026-10-11T10:05:41.740Z",
    "total": 467,
@@ -2450,46 +2453,58 @@
    "diff": 0,
    "gapDays": 0,
    "windowMatched": true
+  },
+  {
+   "at": "2026-12-14T19:29:01.278Z",
+   "total": 591,
+   "window": [
+    "2026-12-07",
+    "2026-12-13"
+   ],
+   "dailySum": 591,
+   "diff": 0,
+   "gapDays": 0,
+   "windowMatched": true
   }
  ],
  "latestVersions": {
-  "0.1.0": 16,
-  "0.1.1": 6,
-  "0.1.10": 3,
-  "0.1.11": 3,
-  "0.1.12": 3,
-  "0.1.13": 3,
-  "0.1.14": 3,
-  "0.1.15": 3,
-  "0.1.16": 3,
-  "0.1.17": 3,
-  "0.1.18": 3,
-  "0.1.19": 4,
-  "0.1.2": 4,
-  "0.1.20": 4,
-  "0.1.21": 4,
-  "0.1.22": 4,
-  "0.1.23": 4,
-  "0.1.24": 6,
-  "0.1.25": 4,
-  "0.1.3": 4,
-  "0.1.4": 4,
-  "0.1.5": 4,
-  "0.1.6": 4,
-  "0.1.7": 3,
-  "0.1.8": 3,
-  "0.1.9": 3,
-  "0.2.0": 5,
-  "0.2.1": 4,
-  "0.2.10": 5,
-  "0.2.11": 369,
-  "0.2.2": 4,
-  "0.2.3": 4,
-  "0.2.4": 4,
-  "0.2.5": 5,
-  "0.2.6": 4,
-  "0.2.7": 4,
-  "0.2.8": 4,
-  "0.2.9": 4
+  "0.1.0": 17,
+  "0.1.1": 7,
+  "0.1.10": 4,
+  "0.1.11": 4,
+  "0.1.12": 4,
+  "0.1.13": 4,
+  "0.1.14": 4,
+  "0.1.15": 4,
+  "0.1.16": 4,
+  "0.1.17": 4,
+  "0.1.18": 4,
+  "0.1.19": 5,
+  "0.1.2": 5,
+  "0.1.20": 5,
+  "0.1.21": 5,
+  "0.1.22": 5,
+  "0.1.23": 5,
+  "0.1.24": 7,
+  "0.1.25": 5,
+  "0.1.3": 5,
+  "0.1.4": 5,
+  "0.1.5": 5,
+  "0.1.6": 5,
+  "0.1.7": 4,
+  "0.1.8": 4,
+  "0.1.9": 4,
+  "0.2.0": 6,
+  "0.2.1": 5,
+  "0.2.10": 7,
+  "0.2.11": 398,
+  "0.2.2": 5,
+  "0.2.3": 5,
+  "0.2.4": 5,
+  "0.2.5": 6,
+  "0.2.6": 5,
+  "0.2.7": 5,
+  "0.2.8": 5,
+  "0.2.9": 5
  }
 }
