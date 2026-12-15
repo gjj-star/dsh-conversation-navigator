@@ -9,8 +9,9 @@
 //   宿主包目录 = 解包后的 npm tarball 目录（内含 package.json 与 lib/index.js）
 //
 // 说明：宿主包是 ESM 且 import 了 *.module.css，Node 无法直接 import，
-// 因此这里只静态解析其 lib/index.js 的 re-export 清单（export { ... }）。
-import { readFileSync } from "node:fs";
+// 因此这里静态解析导出清单：DSH <= 0.2.x 解析 lib/index.js 的 `export { ... }`，
+// DSH >= 0.3.0 浏览器导出迁至 lib/client.js（lib/index.js 仅保留宿主空 apply）。
+import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 
 const BUNDLE = new URL("../lib/client.js", import.meta.url);
@@ -40,11 +41,29 @@ if (usage.size === 0) {
   process.exit(2);
 }
 
-/* ---------- 2) 静态解析宿主包的 re-export 清单 ---------- */
+/* ---------- 2) 静态解析宿主包的导出清单 ---------- */
 const exportedNames = (pkgDir) => {
+  const names = new Set();
+  const clientEntry = join(pkgDir, "lib", "client.js");
+  if (existsSync(clientEntry)) {
+    const raw = readFileSync(clientEntry, "utf8");
+    const loads = [...raw.matchAll(/window\.__ModuleLoader__\.load\(\s*\{\s*id\s*:/g)];
+    let text = raw;
+    for (let i = loads.length - 1; i >= 0; i--) {
+      const start = loads[i].index;
+      const head = raw.slice(start, start + 160);
+      if (!/\bchunk\s*:/.test(head)) {
+        const end = i + 1 < loads.length ? loads[i + 1].index : raw.length;
+        text = raw.slice(start, end);
+        break;
+      }
+    }
+    for (const m of text.matchAll(/\bexports\.(\w+)\s*=/g)) names.add(m[1]);
+    for (const m of text.matchAll(/Object\.defineProperty\(\s*exports\s*,\s*["'`](\w+)["'`]/g)) names.add(m[1]);
+    if (names.size > 0) return names;
+  }
   const idx = join(pkgDir, "lib", "index.js");
   const text = readFileSync(idx, "utf8");
-  const names = new Set();
   for (const m of text.matchAll(/export\s*\{([^}]*)\}/g)) {
     for (const raw of m[1].split(",")) {
       const part = raw.trim();
