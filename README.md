@@ -42,6 +42,7 @@
 - **回到最新 / 全部折叠**:面板底部两个快捷按钮;「全部折叠」在没有展开的轮次时置灰,避免误以为失效
 - **轨迹配色**:用户/插话 = 业务蓝、上下文 = 成功绿、助手 = 紫罗兰、工具 = 琥珀、压缩 = 中性灰(与内置轨迹视图一致的 `--dsw` 主题 token,自动适配明暗主题)
 - **DSH 原生风格**:操作按钮复用官方 `Button`/`Tooltip` 组件与官方图标(搜索、关闭);其余操作图标(导航、加载更早、加载全部、回到最新、全部折叠、切换轮次等)取自 **Lucide** 描边图标集(ISC License,[lucide.dev](https://lucide.dev)),`currentColor` 自动适配明暗主题
+- **多语言跟随(中 / 英)**:接入 DSH `locale` 服务(`cnvnav` 命名空间),按钮、面板文案、提示与轨迹徽标跟随当前 DSH 界面语言实时切换,其他语言自动回退英文
 - 切换工作区/会话自动跟随并重建大纲
 
 ## 安装
@@ -99,7 +100,7 @@ dsh plugin --profile web add ./dsh-conversation-navigator-<version>.tgz
 
 | 宿主 `dsh-client-ui-conversation` | 对应插件版本 | npm 标签 |
 |---|---|---|
-| **≥ 0.1.2-rc.1**（有 `uiConversation` 服务） | **0.2.6 及以后**（当前 0.2.11） | `latest`（默认） |
+| **≥ 0.1.2-rc.1**（有 `uiConversation` 服务） | **0.2.6 及以后**（当前 0.2.12） | `latest`（默认） |
 | **≤ 0.1.1-rc.2**（无 `uiConversation`，旧 `session.chat` 快照） | **0.2.5 及以前** | `legacy` |
 
 - 新宿主直接安装最新版即可（`dsh plugin --profile web add dsh-conversation-navigator`）。

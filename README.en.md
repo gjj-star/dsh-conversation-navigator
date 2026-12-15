@@ -45,6 +45,7 @@ Browser-only (no host behavior), plain JavaScript, zero build step, zero npm dep
 - **Back to latest / Collapse all**: two shortcut buttons at the bottom; "Collapse all" is disabled when no turn is expanded, so it never looks broken for doing nothing
 - **Trajectory colors**: user/steering = business blue, context = success green, assistant = violet, tool = amber, compaction = neutral gray (`--dsw` theme tokens matching the built-in trajectory view, light/dark adaptive)
 - **Native DSH look**: action buttons reuse the official `Button`/`Tooltip` components and official icons (search, close); the remaining icons (navigate, load earlier, load all, back to latest, collapse all, switch modes, …) are outline icons from **Lucide** (ISC License, [lucide.dev](https://lucide.dev)), `currentColor` adaptive to light/dark themes
+- **Locale-aware UI (zh / en)**: registers the `cnvnav` namespace with DSH's `locale` service so all panel copy, buttons, tooltips and badges follow the active DSH interface language live, falling back to English for other locales
 - Follows workspace/session switches automatically and rebuilds the outline
 
 ## Install
@@ -102,7 +103,7 @@ Official v0.1.2-rc.1 made a breaking change to the conversation data layer (conv
 
 | Host `dsh-client-ui-conversation` | Matching plugin version | npm tag |
 |---|---|---|
-| **≥ 0.1.2-rc.1** (has the `uiConversation` service) | **0.2.6 and later** (currently 0.2.11) | `latest` (default) |
+| **≥ 0.1.2-rc.1** (has the `uiConversation` service) | **0.2.6 and later** (currently 0.2.12) | `latest` (default) |
 | **≤ 0.1.1-rc.2** (no `uiConversation`, legacy `session.chat` snapshot) | **0.2.5 and earlier** | `legacy` |
 
 - New hosts can install the latest normally (`dsh plugin --profile web add dsh-conversation-navigator`).
