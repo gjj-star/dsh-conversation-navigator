@@ -1,19 +1,19 @@
 # dsh-conversation-navigator 流量报告
 
-> 自动生成于 2026-12-15 23:18Z · 数据源 npm downloads + GitHub traffic
+> 自动生成于 2026-12-16 14:30Z · 数据源 npm downloads + GitHub traffic
 > 图表：[traffic-trend.svg](./traffic-trend.svg) · 原始归档：[traffic-archive.json](./traffic-archive.json)
 
-## 汇总（2026-08-17 → 2026-12-15）
+## 汇总（2026-08-17 → 2026-12-16）
 
 | 指标 | 累计 | 最近 7 天日均 | 峰值日 |
 | --- | --- | --- | --- |
-| npm 下载 | 13,871 | 101 | 2026-08-17 |
-| GitHub 独立访客 | 790 | 1 | 2026-08-28 |
-| GitHub 独立克隆者 | 1,427 | 12 | 2026-08-17 |
+| npm 下载 | 13,949 | 107 | 2026-08-17 |
+| GitHub 独立访客 | 797 | 2 | 2026-08-28 |
+| GitHub 独立克隆者 | 1,466 | 15 | 2026-08-17 |
 | Stars | 22 | — | — |
 | Forks | 2 | — | — |
 
-最近发版：**0.2.11** @ 2026-09-30（77 天前）
+最近发版：**0.2.11** @ 2026-09-30（78 天前）
 
 ## 逐日明细
 
@@ -138,14 +138,15 @@
 | 2026-12-11 | 146 | 3/3 | 26/14 |  |
 | 2026-12-12 | 144 | 2/2 | 28/17 |  |
 | 2026-12-13 | 113 | 2/2 | 31/20 |  |
-| 2026-12-14 | 226 | — | — |  |
-| 2026-12-15 | 0 | — | — |  |
+| 2026-12-14 | 226 | 3/2 | 23/17 |  |
+| 2026-12-15 | 78 | 34/5 | 33/22 |  |
+| 2026-12-16 | 0 | — | — |  |
 
 ## 流量来源（近 14 天）
 
 | 来源 | 次数 | 独立 |
 | --- | --- | --- |
-| github.com | 7 | 4 |
+| github.com | 12 | 4 |
 | Google | 1 | 1 |
 | relatedrepos.com | 1 | 1 |
 
@@ -154,11 +155,16 @@
 
 | 路径 | 次数 | 独立 |
 | --- | --- | --- |
-| /gjj-star/dsh-conversation-navigator | 23 | 20 |
-| /gjj-star/dsh-conversation-navigator/blob/main/assets/screenshots/01-main-dark.png | 1 | 1 |
+| /gjj-star/dsh-conversation-navigator | 34 | 18 |
+| /gjj-star/dsh-conversation-navigator/pulls | 6 | 1 |
+| /gjj-star/dsh-conversation-navigator/pull/5 | 3 | 1 |
+| /gjj-star/dsh-conversation-navigator/blob/main/assets/screenshots/01-main-dark.png | 2 | 2 |
+| /gjj-star/dsh-conversation-navigator/tree/main/assets/screenshots | 2 | 2 |
+| /gjj-star/dsh-conversation-navigator/actions/runs/48828844346/job/152332495787 | 1 | 1 |
+| /gjj-star/dsh-conversation-navigator/actions/runs/49499721414 | 1 | 1 |
+| /gjj-star/dsh-conversation-navigator/blob/685f562de0c5dbb544eb0827a0cab1b0e144feaf/README.md | 1 | 1 |
 | /gjj-star/dsh-conversation-navigator/blob/main/package.json | 1 | 1 |
-| /gjj-star/dsh-conversation-navigator/graphs/traffic | 1 | 1 |
-| /gjj-star/dsh-conversation-navigator/tree/main/assets/screenshots | 1 | 1 |
+| /gjj-star/dsh-conversation-navigator/commit/0f7852ea530c4800494a23efdb190c92445377cb | 1 | 1 |
 
 ## 口径说明
 
