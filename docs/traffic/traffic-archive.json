@@ -125,7 +125,8 @@
   "2026-12-13": 113,
   "2026-12-14": 226,
   "2026-12-15": 78,
-  "2026-12-16": 0
+  "2026-12-16": 0,
+  "2026-12-17": 0
  },
  "viewsDaily": {
   "2026-08-17": {
@@ -731,6 +732,11 @@
   "2026-12-15": {
    "count": 34,
    "uniques": 5,
+   "source": "github-api"
+  },
+  "2026-12-16": {
+   "count": 6,
+   "uniques": 3,
    "source": "github-api"
   }
  },
@@ -1339,6 +1345,11 @@
    "count": 33,
    "uniques": 22,
    "source": "github-api"
+  },
+  "2026-12-16": {
+   "count": 30,
+   "uniques": 21,
+   "source": "github-api"
   }
  },
  "starsDaily": {
@@ -1516,8 +1527,8 @@
  "referrers": [
   {
    "referrer": "github.com",
-   "count": 12,
-   "uniques": 4
+   "count": 15,
+   "uniques": 5
   },
   {
    "referrer": "Google",
@@ -1534,8 +1545,8 @@
   {
    "path": "/gjj-star/dsh-conversation-navigator",
    "title": "Overview",
-   "count": 34,
-   "uniques": 18
+   "count": 37,
+   "uniques": 19
   },
   {
    "path": "/gjj-star/dsh-conversation-navigator/pulls",
@@ -1562,6 +1573,18 @@
    "uniques": 2
   },
   {
+   "path": "/gjj-star/dsh-conversation-navigator/graphs/traffic",
+   "title": "/graphs/traffic",
+   "count": 2,
+   "uniques": 1
+  },
+  {
+   "path": "/gjj-star/dsh-conversation-navigator/pulse",
+   "title": "/pulse",
+   "count": 2,
+   "uniques": 1
+  },
+  {
    "path": "/gjj-star/dsh-conversation-navigator/actions/runs/48828844346/job/152332495787",
    "title": "/actions/runs/48828844346/job/152332495787",
    "count": 1,
@@ -1578,18 +1601,6 @@
    "title": "/blob/685f562de0c5dbb544eb0827a0cab1b0e144feaf/README.md",
    "count": 1,
    "uniques": 1
-  },
-  {
-   "path": "/gjj-star/dsh-conversation-navigator/blob/main/package.json",
-   "title": "/blob/main/package.json",
-   "count": 1,
-   "uniques": 1
-  },
-  {
-   "path": "/gjj-star/dsh-conversation-navigator/commit/0f7852ea530c4800494a23efdb190c92445377cb",
-   "title": "/commit/0f7852ea530c4800494a23efdb190c92445377cb",
-   "count": 1,
-   "uniques": 1
   }
  ],
  "stats": {
@@ -1597,16 +1608,10 @@
   "forks": 2,
   "watchers": 0,
   "openIssues": 0,
-  "pushedAt": "2026-12-15T08:40:38Z",
-  "size": 18643
+  "pushedAt": "2026-12-16T14:30:14Z",
+  "size": 18686
  },
  "history": [
-  {
-   "at": "2026-11-16T11:33:25.557Z",
-   "npm": "days=92",
-   "github": "views=14 clones=14",
-   "stars": "total=22"
-  },
   {
    "at": "2026-11-17T11:58:39.388Z",
    "npm": "days=93",
@@ -1780,11 +1785,17 @@
    "npm": "days=122",
    "github": "views=14 clones=14",
    "stars": "total=22"
+  },
+  {
+   "at": "2026-12-17T09:58:24.010Z",
+   "npm": "days=123",
+   "github": "views=14 clones=14",
+   "stars": "total=22"
   }
  ],
  "recovered": "recovered from DSH session logs (queries at 2026-08-25 and 2026-09-07); GitHub traffic API keeps only a rolling 14-day window",
  "latestVersion": "0.2.11",
- "updatedAt": "2026-12-16T14:30:12.512Z",
+ "updatedAt": "2026-12-17T09:58:24.010Z",
  "weeklyChecks": [
   {
    "at": "2026-10-13T10:42:38.631Z",
