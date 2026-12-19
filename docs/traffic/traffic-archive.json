@@ -126,8 +126,9 @@
   "2026-12-14": 226,
   "2026-12-15": 78,
   "2026-12-16": 198,
-  "2026-12-17": 0,
-  "2026-12-18": 0
+  "2026-12-17": 164,
+  "2026-12-18": 0,
+  "2026-12-19": 0
  },
  "viewsDaily": {
   "2026-08-17": {
@@ -743,6 +744,11 @@
   "2026-12-17": {
    "count": 4,
    "uniques": 2,
+   "source": "github-api"
+  },
+  "2026-12-18": {
+   "count": 4,
+   "uniques": 3,
    "source": "github-api"
   }
  },
@@ -1361,6 +1367,11 @@
    "count": 40,
    "uniques": 23,
    "source": "github-api"
+  },
+  "2026-12-18": {
+   "count": 37,
+   "uniques": 20,
+   "source": "github-api"
   }
  },
  "starsDaily": {
@@ -1538,8 +1549,13 @@
  "referrers": [
   {
    "referrer": "github.com",
-   "count": 15,
+   "count": 14,
    "uniques": 4
+  },
+  {
+   "referrer": "Bing",
+   "count": 2,
+   "uniques": 1
   },
   {
    "referrer": "Google",
@@ -1556,8 +1572,8 @@
   {
    "path": "/gjj-star/dsh-conversation-navigator",
    "title": "Overview",
-   "count": 37,
-   "uniques": 17
+   "count": 39,
+   "uniques": 19
   },
   {
    "path": "/gjj-star/dsh-conversation-navigator/pulls",
@@ -1570,18 +1586,6 @@
    "title": "/pull/5",
    "count": 3,
    "uniques": 1
-  },
-  {
-   "path": "/gjj-star/dsh-conversation-navigator/blob/main/assets/screenshots/01-main-dark.png",
-   "title": "/blob/main/assets/screenshots/01-main-dark.png",
-   "count": 2,
-   "uniques": 2
-  },
-  {
-   "path": "/gjj-star/dsh-conversation-navigator/tree/main/assets/screenshots",
-   "title": "/tree/main/assets/screenshots",
-   "count": 2,
-   "uniques": 2
   },
   {
    "path": "/gjj-star/dsh-conversation-navigator/graphs/traffic",
@@ -1612,6 +1616,18 @@
    "title": "/actions/runs/49499721414",
    "count": 1,
    "uniques": 1
+  },
+  {
+   "path": "/gjj-star/dsh-conversation-navigator/blob/685f562de0c5dbb544eb0827a0cab1b0e144feaf/README.md",
+   "title": "/blob/685f562de0c5dbb544eb0827a0cab1b0e144feaf/README.md",
+   "count": 1,
+   "uniques": 1
+  },
+  {
+   "path": "/gjj-star/dsh-conversation-navigator/blob/main/assets/screenshots/01-main-dark.png",
+   "title": "/blob/main/assets/screenshots/01-main-dark.png",
+   "count": 1,
+   "uniques": 1
   }
  ],
  "stats": {
@@ -1619,16 +1635,10 @@
   "forks": 2,
   "watchers": 0,
   "openIssues": 0,
-  "pushedAt": "2026-12-17T09:58:25Z",
-  "size": 18707
+  "pushedAt": "2026-12-18T09:44:47Z",
+  "size": 18729
  },
  "history": [
-  {
-   "at": "2026-11-18T11:50:50.249Z",
-   "npm": "days=94",
-   "github": "views=14 clones=14",
-   "stars": "total=22"
-  },
   {
    "at": "2026-11-19T11:47:43.572Z",
    "npm": "days=95",
@@ -1802,24 +1812,18 @@
    "npm": "days=124",
    "github": "views=14 clones=14",
    "stars": "total=22"
+  },
+  {
+   "at": "2026-12-19T09:20:37.720Z",
+   "npm": "days=125",
+   "github": "views=14 clones=14",
+   "stars": "total=22"
   }
  ],
  "recovered": "recovered from DSH session logs (queries at 2026-08-25 and 2026-09-07); GitHub traffic API keeps only a rolling 14-day window",
  "latestVersion": "0.2.11",
- "updatedAt": "2026-12-18T09:44:45.951Z",
+ "updatedAt": "2026-12-19T09:20:37.720Z",
  "weeklyChecks": [
-  {
-   "at": "2026-10-15T08:23:02.400Z",
-   "total": 482,
-   "window": [
-    "2026-10-07",
-    "2026-10-13"
-   ],
-   "dailySum": 482,
-   "diff": 0,
-   "gapDays": 1,
-   "windowMatched": true
-  },
   {
    "at": "2026-10-17T07:52:07.886Z",
    "total": 482,
@@ -2539,46 +2543,58 @@
    "diff": 0,
    "gapDays": 0,
    "windowMatched": true
+  },
+  {
+   "at": "2026-12-19T09:20:37.720Z",
+   "total": 1069,
+   "window": [
+    "2026-12-11",
+    "2026-12-17"
+   ],
+   "dailySum": 1069,
+   "diff": 0,
+   "gapDays": 0,
+   "windowMatched": true
   }
  ],
  "latestVersions": {
   "0.1.0": 21,
-  "0.1.1": 15,
-  "0.1.10": 10,
-  "0.1.11": 10,
-  "0.1.12": 11,
-  "0.1.13": 10,
-  "0.1.14": 10,
-  "0.1.15": 11,
-  "0.1.16": 9,
-  "0.1.17": 10,
-  "0.1.18": 12,
-  "0.1.19": 10,
-  "0.1.2": 15,
-  "0.1.20": 10,
-  "0.1.21": 11,
-  "0.1.22": 10,
-  "0.1.23": 10,
-  "0.1.24": 12,
-  "0.1.25": 11,
-  "0.1.3": 16,
-  "0.1.4": 17,
-  "0.1.5": 15,
-  "0.1.6": 14,
-  "0.1.7": 16,
-  "0.1.8": 15,
-  "0.1.9": 14,
+  "0.1.1": 16,
+  "0.1.10": 13,
+  "0.1.11": 13,
+  "0.1.12": 14,
+  "0.1.13": 13,
+  "0.1.14": 13,
+  "0.1.15": 14,
+  "0.1.16": 12,
+  "0.1.17": 14,
+  "0.1.18": 15,
+  "0.1.19": 13,
+  "0.1.2": 16,
+  "0.1.20": 13,
+  "0.1.21": 14,
+  "0.1.22": 13,
+  "0.1.23": 13,
+  "0.1.24": 15,
+  "0.1.25": 14,
+  "0.1.3": 17,
+  "0.1.4": 18,
+  "0.1.5": 16,
+  "0.1.6": 15,
+  "0.1.7": 17,
+  "0.1.8": 16,
+  "0.1.9": 15,
   "0.2.0": 13,
-  "0.2.1": 13,
-  "0.2.10": 12,
-  "0.2.11": 489,
-  "0.2.2": 12,
-  "0.2.3": 11,
-  "0.2.4": 13,
-  "0.2.5": 13,
-  "0.2.6": 11,
-  "0.2.7": 13,
-  "0.2.8": 13,
-  "0.2.9": 11
+  "0.2.1": 14,
+  "0.2.10": 15,
+  "0.2.11": 539,
+  "0.2.2": 13,
+  "0.2.3": 12,
+  "0.2.4": 14,
+  "0.2.5": 14,
+  "0.2.6": 12,
+  "0.2.7": 14,
+  "0.2.8": 14,
+  "0.2.9": 12
  }
 }
