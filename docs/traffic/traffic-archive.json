@@ -130,8 +130,9 @@
   "2026-12-18": 123,
   "2026-12-19": 59,
   "2026-12-20": 65,
-  "2026-12-21": 0,
-  "2026-12-22": 0
+  "2026-12-21": 77,
+  "2026-12-22": 0,
+  "2026-12-23": 0
  },
  "viewsDaily": {
   "2026-08-17": {
@@ -767,6 +768,11 @@
   "2026-12-21": {
    "count": 0,
    "uniques": 0,
+   "source": "github-api"
+  },
+  "2026-12-22": {
+   "count": 1,
+   "uniques": 1,
    "source": "github-api"
   }
  },
@@ -1405,6 +1411,11 @@
    "count": 28,
    "uniques": 19,
    "source": "github-api"
+  },
+  "2026-12-22": {
+   "count": 25,
+   "uniques": 15,
+   "source": "github-api"
   }
  },
  "starsDaily": {
@@ -1605,8 +1616,8 @@
   {
    "path": "/gjj-star/dsh-conversation-navigator",
    "title": "Overview",
-   "count": 38,
-   "uniques": 18
+   "count": 37,
+   "uniques": 16
   },
   {
    "path": "/gjj-star/dsh-conversation-navigator/pulls",
@@ -1668,16 +1679,10 @@
   "forks": 2,
   "watchers": 0,
   "openIssues": 0,
-  "pushedAt": "2026-12-21T10:45:09Z",
-  "size": 18794
+  "pushedAt": "2026-12-22T10:23:14Z",
+  "size": 18816
  },
  "history": [
-  {
-   "at": "2026-11-22T11:33:58.390Z",
-   "npm": "days=98",
-   "github": "views=14 clones=14",
-   "stars": "total=22"
-  },
   {
    "at": "2026-11-23T12:58:35.477Z",
    "npm": "days=99",
@@ -1851,24 +1856,18 @@
    "npm": "days=128",
    "github": "views=14 clones=14",
    "stars": "total=22"
+  },
+  {
+   "at": "2026-12-23T10:16:17.186Z",
+   "npm": "days=129",
+   "github": "views=14 clones=14",
+   "stars": "total=22"
   }
  ],
  "recovered": "recovered from DSH session logs (queries at 2026-08-25 and 2026-09-07); GitHub traffic API keeps only a rolling 14-day window",
  "latestVersion": "0.2.11",
- "updatedAt": "2026-12-22T10:23:12.897Z",
+ "updatedAt": "2026-12-23T10:16:17.186Z",
  "weeklyChecks": [
-  {
-   "at": "2026-10-20T08:38:07.901Z",
-   "total": 305,
-   "window": [
-    "2026-10-12",
-    "2026-10-18"
-   ],
-   "dailySum": 305,
-   "diff": 0,
-   "gapDays": 3,
-   "windowMatched": true
-  },
   {
    "at": "2026-10-22T08:41:51.258Z",
    "total": 305,
@@ -2592,6 +2591,18 @@
     "day": "2026-12-21",
     "value": 77
    }
+  },
+  {
+   "at": "2026-12-23T10:16:17.186Z",
+   "total": 764,
+   "window": [
+    "2026-12-15",
+    "2026-12-21"
+   ],
+   "dailySum": 764,
+   "diff": 0,
+   "gapDays": 0,
+   "windowMatched": true
   }
  ],
  "latestVersions": {

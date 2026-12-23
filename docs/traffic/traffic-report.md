@@ -1,19 +1,19 @@
 # dsh-conversation-navigator 流量报告
 
-> 自动生成于 2026-12-22 10:23Z · 数据源 npm downloads + GitHub traffic
+> 自动生成于 2026-12-23 10:16Z · 数据源 npm downloads + GitHub traffic
 > 图表：[traffic-trend.svg](./traffic-trend.svg) · 原始归档：[traffic-archive.json](./traffic-archive.json)
 
-## 汇总（2026-08-17 → 2026-12-22）
+## 汇总（2026-08-17 → 2026-12-23）
 
 | 指标 | 累计 | 最近 7 天日均 | 峰值日 |
 | --- | --- | --- | --- |
-| npm 下载 | 14,558 | 87 | 2026-08-17 |
-| GitHub 独立访客 | 808 | 2 | 2026-08-28 |
-| GitHub 独立克隆者 | 1,580 | 16 | 2026-08-17 |
+| npm 下载 | 14,635 | 70 | 2026-08-17 |
+| GitHub 独立访客 | 809 | 1 | 2026-08-28 |
+| GitHub 独立克隆者 | 1,595 | 15 | 2026-08-17 |
 | Stars | 22 | — | — |
 | Forks | 2 | — | — |
 
-最近发版：**0.2.11** @ 2026-09-30（83 天前）
+最近发版：**0.2.11** @ 2026-09-30（84 天前）
 
 ## 逐日明细
 
@@ -145,8 +145,9 @@
 | 2026-12-18 | 123 | 4/3 | 37/20 |  |
 | 2026-12-19 | 59 | 2/2 | 21/14 |  |
 | 2026-12-20 | 65 | 2/1 | 23/17 |  |
-| 2026-12-21 | 0 | 0/0 | 28/19 |  |
-| 2026-12-22 | 0 | — | — |  |
+| 2026-12-21 | 77 | 0/0 | 28/19 |  |
+| 2026-12-22 | 0 | 1/1 | 25/15 |  |
+| 2026-12-23 | 0 | — | — |  |
 
 ## 流量来源（近 14 天）
 
@@ -162,7 +163,7 @@
 
 | 路径 | 次数 | 独立 |
 | --- | --- | --- |
-| /gjj-star/dsh-conversation-navigator | 38 | 18 |
+| /gjj-star/dsh-conversation-navigator | 37 | 16 |
 | /gjj-star/dsh-conversation-navigator/pulls | 6 | 1 |
 | /gjj-star/dsh-conversation-navigator/pull/5 | 3 | 1 |
 | /gjj-star/dsh-conversation-navigator/tree/main/assets/screenshots | 2 | 2 |
